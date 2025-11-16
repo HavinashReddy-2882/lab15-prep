@@ -32,7 +32,7 @@ jobs:
           context: ./springbootexamproject
           file: ./springbootexamproject/backend.Dockerfile
           push: true
-          tags: ${{ secrets.DOCKER_USERNAME }}/ansiblefrontend:latest
+          tags: ${{ secrets.DOCKER_USERNAME }}/ansible-prep-final-backend:latest
 
       # Step 5 — Build & Push Frontend Image
       - name: Build and Push Frontend Image
@@ -41,4 +41,4 @@ jobs:
           context: ./reactexamapp
           file: ./reactexamapp/frontend.Dockerfile
           push: true
-          tags: ${{ secrets.DOCKER_USERNAME }}/ansiblebackend:latest
+          tags: ${{ secrets.DOCKER_USERNAME }}/ansible-prep-final-frontend:latest
